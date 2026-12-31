@@ -1,0 +1,692 @@
+// !$*UTF8*$!
+{
+	"archiveVersion" = "1";
+	"classes" = {
+	};
+	"objectVersion" = "56";
+	"objects" = {
+		"95262F7C37147626430AE7A9" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "SharedScrollSession.swift";
+			"sourceTree" = "<group>";
+		};
+		"447000C59DE3C3EEE3844BF0" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "TalonShotApp.swift";
+			"sourceTree" = "<group>";
+		};
+		"B7B5A9CB4BF30B30D1842B93" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "Theme/TalonTheme.swift";
+			"sourceTree" = "<group>";
+		};
+		"C8A9D5592ED3DC5A2FB8E335" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "Models/ShotModels.swift";
+			"sourceTree" = "<group>";
+		};
+		"01EBF9176D623C47FA6BD16B" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "Models/ScreenshotAsset.swift";
+			"sourceTree" = "<group>";
+		};
+		"86D961A9A42FF82DE08E379A" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "Engines/ImageUtilities.swift";
+			"sourceTree" = "<group>";
+		};
+		"0BC23BED3DA5B90AAFE4A530" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "Engines/StitchEngine.swift";
+			"sourceTree" = "<group>";
+		};
+		"F85425EB5835D4E9840B6754" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "Engines/VideoScrollStitchEngine.swift";
+			"sourceTree" = "<group>";
+		};
+		"1757C752FACA1DD4FD2A94A6" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "Engines/WebpageCaptureEngine.swift";
+			"sourceTree" = "<group>";
+		};
+		"963E6CE5AFFC0DE07AD62BAA" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "Engines/PrivacyRedactionEngine.swift";
+			"sourceTree" = "<group>";
+		};
+		"1B0218AE036319A78860CECF" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "Engines/AnnotationRenderer.swift";
+			"sourceTree" = "<group>";
+		};
+		"5C407B1C93B5BAA7810C375C" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "Engines/MockupRenderer.swift";
+			"sourceTree" = "<group>";
+		};
+		"CD8065E4772E0B7986C0B02D" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "Engines/PhotoLibraryService.swift";
+			"sourceTree" = "<group>";
+		};
+		"6DFF0E11AB4C31D8302711F5" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "Stores/TalonShotStore.swift";
+			"sourceTree" = "<group>";
+		};
+		"B87379D301D333EFB46F618B" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "Views/RootTabView.swift";
+			"sourceTree" = "<group>";
+		};
+		"CFB8BAFCC39D46611B5016FD" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "Views/StitchWorkspaceView.swift";
+			"sourceTree" = "<group>";
+		};
+		"A2E9838305F73A0A42FA4CB0" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "Views/SeamAdjusterView.swift";
+			"sourceTree" = "<group>";
+		};
+		"9748C024955894E8A260678E" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "Views/LiveScrollCaptureSheet.swift";
+			"sourceTree" = "<group>";
+		};
+		"6A15C0169666B9B89701F1AE" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "Views/StudioEditorView.swift";
+			"sourceTree" = "<group>";
+		};
+		"96AC2FFFBBB41159E7A16DA4" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "Views/WebpageCaptureView.swift";
+			"sourceTree" = "<group>";
+		};
+		"D73D2E1AFE1F873AA1F72519" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "Views/ScreenshotVaultView.swift";
+			"sourceTree" = "<group>";
+		};
+		"70BF587E9B8B6C0AEA475356" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "folder.assetcatalog";
+			"path" = "Assets.xcassets";
+			"sourceTree" = "<group>";
+		};
+		"B8D544E98F4F2804D4113D44" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "text.plist.entitlements";
+			"path" = "TalonShot.entitlements";
+			"sourceTree" = "<group>";
+		};
+		"2889D66E550E3A2D88D72197" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "SampleHandler.swift";
+			"sourceTree" = "<group>";
+		};
+		"4EC8F6C4F12EECA6DB4E5A5C" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "text.plist.xml";
+			"path" = "Info.plist";
+			"sourceTree" = "<group>";
+		};
+		"5F777CA9B9615CE01A3729C0" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "text.plist.entitlements";
+			"path" = "TalonShotBroadcastUpload.entitlements";
+			"sourceTree" = "<group>";
+		};
+		"ADF028D93B03530236D2977A" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "TalonShotTests.swift";
+			"sourceTree" = "<group>";
+		};
+		"7A6860A1A04070265E6C4DE6" = {
+			"isa" = "PBXGroup";
+			"children" = ("95262F7C37147626430AE7A9");
+			"path" = "Shared";
+			"sourceTree" = "<group>";
+		};
+		"CF8D0BD4B75E8C2C174692A5" = {
+			"isa" = "PBXGroup";
+			"children" = ("447000C59DE3C3EEE3844BF0", "B7B5A9CB4BF30B30D1842B93", "C8A9D5592ED3DC5A2FB8E335", "01EBF9176D623C47FA6BD16B", "86D961A9A42FF82DE08E379A", "0BC23BED3DA5B90AAFE4A530", "F85425EB5835D4E9840B6754", "1757C752FACA1DD4FD2A94A6", "963E6CE5AFFC0DE07AD62BAA", "1B0218AE036319A78860CECF", "5C407B1C93B5BAA7810C375C", "CD8065E4772E0B7986C0B02D", "6DFF0E11AB4C31D8302711F5", "B87379D301D333EFB46F618B", "CFB8BAFCC39D46611B5016FD", "A2E9838305F73A0A42FA4CB0", "9748C024955894E8A260678E", "6A15C0169666B9B89701F1AE", "96AC2FFFBBB41159E7A16DA4", "D73D2E1AFE1F873AA1F72519", "70BF587E9B8B6C0AEA475356", "B8D544E98F4F2804D4113D44");
+			"path" = "TalonShot";
+			"sourceTree" = "<group>";
+		};
+		"DB1B645D927A85C5D0FC9BC3" = {
+			"isa" = "PBXGroup";
+			"children" = ("2889D66E550E3A2D88D72197", "4EC8F6C4F12EECA6DB4E5A5C", "5F777CA9B9615CE01A3729C0");
+			"path" = "TalonShotBroadcastUpload";
+			"sourceTree" = "<group>";
+		};
+		"EEFE21A1443933CA4DE017DA" = {
+			"isa" = "PBXGroup";
+			"children" = ("ADF028D93B03530236D2977A");
+			"path" = "TalonShotTests";
+			"sourceTree" = "<group>";
+		};
+		"69CF7C777BF3F89E5E681C38" = {
+			"isa" = "PBXFileReference";
+			"explicitFileType" = "wrapper.application";
+			"includeInIndex" = "0";
+			"path" = "TalonShot.app";
+			"sourceTree" = "BUILT_PRODUCTS_DIR";
+		};
+		"97A0D4FD99C683BE65AC4B52" = {
+			"isa" = "PBXFileReference";
+			"explicitFileType" = "wrapper.app-extension";
+			"includeInIndex" = "0";
+			"path" = "TalonShotBroadcastUpload.appex";
+			"sourceTree" = "BUILT_PRODUCTS_DIR";
+		};
+		"482C08BAF9D4734B109BFB0F" = {
+			"isa" = "PBXFileReference";
+			"explicitFileType" = "wrapper.cfbundle";
+			"includeInIndex" = "0";
+			"path" = "TalonShotTests.xctest";
+			"sourceTree" = "BUILT_PRODUCTS_DIR";
+		};
+		"5839C6C32E38EB6167677563" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "2889D66E550E3A2D88D72197";
+		};
+		"0D3963B6CB4B126A48112072" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "95262F7C37147626430AE7A9";
+		};
+		"597FD57E57ED99CEBFF1BB02" = {
+			"isa" = "PBXSourcesBuildPhase";
+			"buildActionMask" = "2147483647";
+			"files" = ("5839C6C32E38EB6167677563", "0D3963B6CB4B126A48112072");
+			"runOnlyForDeploymentPostprocessing" = "0";
+		};
+		"30DF5DB2668C55DBD174B4FC" = {
+			"isa" = "PBXFrameworksBuildPhase";
+			"buildActionMask" = "2147483647";
+			"files" = ();
+			"runOnlyForDeploymentPostprocessing" = "0";
+		};
+		"3F447DE10FA5EDEA89764824" = {
+			"isa" = "PBXResourcesBuildPhase";
+			"buildActionMask" = "2147483647";
+			"files" = ();
+			"runOnlyForDeploymentPostprocessing" = "0";
+		};
+		"671FF5B54215569401B4BD8D" = {
+			"isa" = "XCBuildConfiguration";
+			"buildSettings" = {
+				"PRODUCT_NAME" = "$(TARGET_NAME)";
+				"PRODUCT_BUNDLE_IDENTIFIER" = "com.dzg.apple.talon-shot.hx.BroadcastUpload";
+				"DEVELOPMENT_TEAM" = "NYHN8JPMPT";
+				"CODE_SIGN_STYLE" = "Automatic";
+				"CODE_SIGN_ENTITLEMENTS" = "TalonShotBroadcastUpload/TalonShotBroadcastUpload.entitlements";
+				"INFOPLIST_FILE" = "TalonShotBroadcastUpload/Info.plist";
+				"GENERATE_INFOPLIST_FILE" = "NO";
+				"MARKETING_VERSION" = "1.0";
+				"CURRENT_PROJECT_VERSION" = "1";
+				"SKIP_INSTALL" = "YES";
+				"APPLICATION_EXTENSION_API_ONLY" = "YES";
+				"LD_RUNPATH_SEARCH_PATHS" = "$(inherited) @executable_path/Frameworks @executable_path/../../Frameworks";
+				"SWIFT_OPTIMIZATION_LEVEL" = "-Onone";
+				"SWIFT_ACTIVE_COMPILATION_CONDITIONS" = "DEBUG $(inherited)";
+				"ENABLE_TESTABILITY" = "YES";
+				"DEBUG_INFORMATION_FORMAT" = "dwarf";
+				"ONLY_ACTIVE_ARCH" = "YES";
+			};
+			"name" = "Debug";
+		};
+		"B1C14553AA5E7F502547C645" = {
+			"isa" = "XCBuildConfiguration";
+			"buildSettings" = {
+				"PRODUCT_NAME" = "$(TARGET_NAME)";
+				"PRODUCT_BUNDLE_IDENTIFIER" = "com.dzg.apple.talon-shot.hx.BroadcastUpload";
+				"DEVELOPMENT_TEAM" = "NYHN8JPMPT";
+				"CODE_SIGN_STYLE" = "Automatic";
+				"CODE_SIGN_ENTITLEMENTS" = "TalonShotBroadcastUpload/TalonShotBroadcastUpload.entitlements";
+				"INFOPLIST_FILE" = "TalonShotBroadcastUpload/Info.plist";
+				"GENERATE_INFOPLIST_FILE" = "NO";
+				"MARKETING_VERSION" = "1.0";
+				"CURRENT_PROJECT_VERSION" = "1";
+				"SKIP_INSTALL" = "YES";
+				"APPLICATION_EXTENSION_API_ONLY" = "YES";
+				"LD_RUNPATH_SEARCH_PATHS" = "$(inherited) @executable_path/Frameworks @executable_path/../../Frameworks";
+				"SWIFT_OPTIMIZATION_LEVEL" = "-O";
+				"SWIFT_COMPILATION_MODE" = "wholemodule";
+				"DEBUG_INFORMATION_FORMAT" = "dwarf-with-dsym";
+			};
+			"name" = "Release";
+		};
+		"9F9A46796AEE0FA0E96B41C6" = {
+			"isa" = "XCConfigurationList";
+			"buildConfigurations" = ("671FF5B54215569401B4BD8D", "B1C14553AA5E7F502547C645");
+			"defaultConfigurationIsVisible" = "0";
+			"defaultConfigurationName" = "Release";
+		};
+		"BD0B4BE80B34893AE90BC569" = {
+			"isa" = "PBXNativeTarget";
+			"buildConfigurationList" = "9F9A46796AEE0FA0E96B41C6";
+			"buildPhases" = ("597FD57E57ED99CEBFF1BB02", "30DF5DB2668C55DBD174B4FC", "3F447DE10FA5EDEA89764824");
+			"buildRules" = ();
+			"dependencies" = ();
+			"name" = "TalonShotBroadcastUpload";
+			"productName" = "TalonShotBroadcastUpload";
+			"productReference" = "97A0D4FD99C683BE65AC4B52";
+			"productType" = "com.apple.product-type.app-extension";
+		};
+		"CEB512FCFA947121DC77C311" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "447000C59DE3C3EEE3844BF0";
+		};
+		"D14D62847D06029A32FC76D4" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "B7B5A9CB4BF30B30D1842B93";
+		};
+		"79E3DA072563DE416EAB85F2" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "C8A9D5592ED3DC5A2FB8E335";
+		};
+		"EA0643CBB4B5A2120FDAB4E4" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "01EBF9176D623C47FA6BD16B";
+		};
+		"3EFDC516DB1B90FCFDB2AC27" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "86D961A9A42FF82DE08E379A";
+		};
+		"4D1294E275BC5B0E2CD7219A" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "0BC23BED3DA5B90AAFE4A530";
+		};
+		"7A0E9AD148FCBEAB1BBAA5E1" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "F85425EB5835D4E9840B6754";
+		};
+		"8D89689FE553FEC2DC4FF630" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "1757C752FACA1DD4FD2A94A6";
+		};
+		"8E37CAEC5B200C839401CDC5" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "963E6CE5AFFC0DE07AD62BAA";
+		};
+		"7D261E2814D4C02522CE05DD" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "1B0218AE036319A78860CECF";
+		};
+		"4FD9F904345DAE16B2C8E7B4" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "5C407B1C93B5BAA7810C375C";
+		};
+		"C3072FA42B21C5A3E0F0CBBC" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "CD8065E4772E0B7986C0B02D";
+		};
+		"90002285755798DADE40CBF8" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "6DFF0E11AB4C31D8302711F5";
+		};
+		"5BF01D13499532C85BFC2561" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "B87379D301D333EFB46F618B";
+		};
+		"2CD666CD3D631C42224EEC03" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "CFB8BAFCC39D46611B5016FD";
+		};
+		"46C73CC08E980E4FD33C257F" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "A2E9838305F73A0A42FA4CB0";
+		};
+		"22960D407F7E3D02BBA9AEE3" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "9748C024955894E8A260678E";
+		};
+		"30B88E3AE1C9F6209151B945" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "6A15C0169666B9B89701F1AE";
+		};
+		"4730992D4042526884C14BBD" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "96AC2FFFBBB41159E7A16DA4";
+		};
+		"A2316D2CE1136F0353FF2344" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "D73D2E1AFE1F873AA1F72519";
+		};
+		"AEF89CFD49422B4102859191" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "95262F7C37147626430AE7A9";
+		};
+		"8682261519D15BD64A9E5D31" = {
+			"isa" = "PBXSourcesBuildPhase";
+			"buildActionMask" = "2147483647";
+			"files" = ("CEB512FCFA947121DC77C311", "D14D62847D06029A32FC76D4", "79E3DA072563DE416EAB85F2", "EA0643CBB4B5A2120FDAB4E4", "3EFDC516DB1B90FCFDB2AC27", "4D1294E275BC5B0E2CD7219A", "7A0E9AD148FCBEAB1BBAA5E1", "8D89689FE553FEC2DC4FF630", "8E37CAEC5B200C839401CDC5", "7D261E2814D4C02522CE05DD", "4FD9F904345DAE16B2C8E7B4", "C3072FA42B21C5A3E0F0CBBC", "90002285755798DADE40CBF8", "5BF01D13499532C85BFC2561", "2CD666CD3D631C42224EEC03", "46C73CC08E980E4FD33C257F", "22960D407F7E3D02BBA9AEE3", "30B88E3AE1C9F6209151B945", "4730992D4042526884C14BBD", "A2316D2CE1136F0353FF2344", "AEF89CFD49422B4102859191");
+			"runOnlyForDeploymentPostprocessing" = "0";
+		};
+		"F001BC2AF9EB5498B3360756" = {
+			"isa" = "PBXFrameworksBuildPhase";
+			"buildActionMask" = "2147483647";
+			"files" = ();
+			"runOnlyForDeploymentPostprocessing" = "0";
+		};
+		"F228455F2193A88CCDF690E4" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "70BF587E9B8B6C0AEA475356";
+		};
+		"E28FAD8F60ECDED9B4AD087A" = {
+			"isa" = "PBXResourcesBuildPhase";
+			"buildActionMask" = "2147483647";
+			"files" = ("F228455F2193A88CCDF690E4");
+			"runOnlyForDeploymentPostprocessing" = "0";
+		};
+		"2DECFCF85C0D5F73B04131BD" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "97A0D4FD99C683BE65AC4B52";
+			"settings" = {
+				"ATTRIBUTES" = ("RemoveHeadersOnCopy");
+			};
+		};
+		"199C2D8D5AF51F28DFE89B22" = {
+			"isa" = "PBXCopyFilesBuildPhase";
+			"buildActionMask" = "2147483647";
+			"dstPath" = "";
+			"dstSubfolderSpec" = "13";
+			"files" = ("2DECFCF85C0D5F73B04131BD");
+			"name" = "Embed Foundation Extensions";
+			"runOnlyForDeploymentPostprocessing" = "0";
+		};
+		"5FD45A0B5E568EA3EEE3D282" = {
+			"isa" = "PBXContainerItemProxy";
+			"containerPortal" = "98F54143AB4E86B28C3AFEE0";
+			"proxyType" = "1";
+			"remoteGlobalIDString" = "BD0B4BE80B34893AE90BC569";
+			"remoteInfo" = "TalonShotBroadcastUpload";
+		};
+		"5ACDA7960EFED375E093744C" = {
+			"isa" = "PBXTargetDependency";
+			"target" = "BD0B4BE80B34893AE90BC569";
+			"targetProxy" = "5FD45A0B5E568EA3EEE3D282";
+		};
+		"C970BFEEA9A3F34DC1B3D2A8" = {
+			"isa" = "XCBuildConfiguration";
+			"buildSettings" = {
+				"PRODUCT_NAME" = "$(TARGET_NAME)";
+				"PRODUCT_BUNDLE_IDENTIFIER" = "com.dzg.apple.talon-shot.hx";
+				"DEVELOPMENT_TEAM" = "NYHN8JPMPT";
+				"CODE_SIGN_STYLE" = "Automatic";
+				"CODE_SIGN_ENTITLEMENTS" = "TalonShot/TalonShot.entitlements";
+				"ASSETCATALOG_COMPILER_APPICON_NAME" = "AppIcon";
+				"ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME" = "AccentColor";
+				"GENERATE_INFOPLIST_FILE" = "YES";
+				"INFOPLIST_KEY_CFBundleDisplayName" = "TalonShot";
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation" = "YES";
+				"INFOPLIST_KEY_UILaunchScreen_Generation" = "YES";
+				"INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone" = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				"INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad" = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				"INFOPLIST_KEY_NSPhotoLibraryUsageDescription" = "TalonShot 需要读取相册中的截图与录屏，以自动拼成长图、识别文字和清理原图。";
+				"INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription" = "TalonShot 需要将生成的无损长截图、打码和美化图片保存到你的系统相册。";
+				"MARKETING_VERSION" = "1.0";
+				"CURRENT_PROJECT_VERSION" = "1";
+				"LD_RUNPATH_SEARCH_PATHS" = "$(inherited) @executable_path/Frameworks";
+				"SWIFT_OPTIMIZATION_LEVEL" = "-Onone";
+				"SWIFT_ACTIVE_COMPILATION_CONDITIONS" = "DEBUG $(inherited)";
+				"ENABLE_TESTABILITY" = "YES";
+				"DEBUG_INFORMATION_FORMAT" = "dwarf";
+				"ONLY_ACTIVE_ARCH" = "YES";
+			};
+			"name" = "Debug";
+		};
+		"8A27F3F996151BA210BB92B4" = {
+			"isa" = "XCBuildConfiguration";
+			"buildSettings" = {
+				"PRODUCT_NAME" = "$(TARGET_NAME)";
+				"PRODUCT_BUNDLE_IDENTIFIER" = "com.dzg.apple.talon-shot.hx";
+				"DEVELOPMENT_TEAM" = "NYHN8JPMPT";
+				"CODE_SIGN_STYLE" = "Automatic";
+				"CODE_SIGN_ENTITLEMENTS" = "TalonShot/TalonShot.entitlements";
+				"ASSETCATALOG_COMPILER_APPICON_NAME" = "AppIcon";
+				"ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME" = "AccentColor";
+				"GENERATE_INFOPLIST_FILE" = "YES";
+				"INFOPLIST_KEY_CFBundleDisplayName" = "TalonShot";
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation" = "YES";
+				"INFOPLIST_KEY_UILaunchScreen_Generation" = "YES";
+				"INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone" = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				"INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad" = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				"INFOPLIST_KEY_NSPhotoLibraryUsageDescription" = "TalonShot 需要读取相册中的截图与录屏，以自动拼成长图、识别文字和清理原图。";
+				"INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription" = "TalonShot 需要将生成的无损长截图、打码和美化图片保存到你的系统相册。";
+				"MARKETING_VERSION" = "1.0";
+				"CURRENT_PROJECT_VERSION" = "1";
+				"LD_RUNPATH_SEARCH_PATHS" = "$(inherited) @executable_path/Frameworks";
+				"SWIFT_OPTIMIZATION_LEVEL" = "-O";
+				"SWIFT_COMPILATION_MODE" = "wholemodule";
+				"DEBUG_INFORMATION_FORMAT" = "dwarf-with-dsym";
+			};
+			"name" = "Release";
+		};
+		"B6FACB5E244FF2A1D8159DFE" = {
+			"isa" = "XCConfigurationList";
+			"buildConfigurations" = ("C970BFEEA9A3F34DC1B3D2A8", "8A27F3F996151BA210BB92B4");
+			"defaultConfigurationIsVisible" = "0";
+			"defaultConfigurationName" = "Release";
+		};
+		"EE349EED174D9AA5FCECC333" = {
+			"isa" = "PBXNativeTarget";
+			"buildConfigurationList" = "B6FACB5E244FF2A1D8159DFE";
+			"buildPhases" = ("8682261519D15BD64A9E5D31", "F001BC2AF9EB5498B3360756", "E28FAD8F60ECDED9B4AD087A", "199C2D8D5AF51F28DFE89B22");
+			"buildRules" = ();
+			"dependencies" = ("5ACDA7960EFED375E093744C");
+			"name" = "TalonShot";
+			"productName" = "TalonShot";
+			"productReference" = "69CF7C777BF3F89E5E681C38";
+			"productType" = "com.apple.product-type.application";
+		};
+		"DE4E7FA21A57D719CBC49B7F" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "ADF028D93B03530236D2977A";
+		};
+		"29BEEA3D856852A8CC3247ED" = {
+			"isa" = "PBXSourcesBuildPhase";
+			"buildActionMask" = "2147483647";
+			"files" = ("DE4E7FA21A57D719CBC49B7F");
+			"runOnlyForDeploymentPostprocessing" = "0";
+		};
+		"D6B208DB47DA230159E08E40" = {
+			"isa" = "PBXFrameworksBuildPhase";
+			"buildActionMask" = "2147483647";
+			"files" = ();
+			"runOnlyForDeploymentPostprocessing" = "0";
+		};
+		"96B4702EF39C73C4DCF44E6C" = {
+			"isa" = "PBXResourcesBuildPhase";
+			"buildActionMask" = "2147483647";
+			"files" = ();
+			"runOnlyForDeploymentPostprocessing" = "0";
+		};
+		"D36D33020B6BB89396BD1B34" = {
+			"isa" = "PBXContainerItemProxy";
+			"containerPortal" = "98F54143AB4E86B28C3AFEE0";
+			"proxyType" = "1";
+			"remoteGlobalIDString" = "EE349EED174D9AA5FCECC333";
+			"remoteInfo" = "TalonShot";
+		};
+		"DEE5A4BC5DC6E6969D361F5B" = {
+			"isa" = "PBXTargetDependency";
+			"target" = "EE349EED174D9AA5FCECC333";
+			"targetProxy" = "D36D33020B6BB89396BD1B34";
+		};
+		"D8E314A2AFF7FC0BEB0DB544" = {
+			"isa" = "XCBuildConfiguration";
+			"buildSettings" = {
+				"PRODUCT_NAME" = "$(TARGET_NAME)";
+				"PRODUCT_BUNDLE_IDENTIFIER" = "com.dzg.apple.talon-shot.hx.tests";
+				"DEVELOPMENT_TEAM" = "NYHN8JPMPT";
+				"CODE_SIGN_STYLE" = "Automatic";
+				"GENERATE_INFOPLIST_FILE" = "YES";
+				"TEST_HOST" = "$(BUILT_PRODUCTS_DIR)/TalonShot.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/TalonShot";
+				"BUNDLE_LOADER" = "$(TEST_HOST)";
+				"SWIFT_OPTIMIZATION_LEVEL" = "-Onone";
+				"SWIFT_ACTIVE_COMPILATION_CONDITIONS" = "DEBUG $(inherited)";
+				"ENABLE_TESTABILITY" = "YES";
+				"DEBUG_INFORMATION_FORMAT" = "dwarf";
+				"ONLY_ACTIVE_ARCH" = "YES";
+			};
+			"name" = "Debug";
+		};
+		"D56D1C6A5B928E5674DE44A6" = {
+			"isa" = "XCBuildConfiguration";
+			"buildSettings" = {
+				"PRODUCT_NAME" = "$(TARGET_NAME)";
+				"PRODUCT_BUNDLE_IDENTIFIER" = "com.dzg.apple.talon-shot.hx.tests";
+				"DEVELOPMENT_TEAM" = "NYHN8JPMPT";
+				"CODE_SIGN_STYLE" = "Automatic";
+				"GENERATE_INFOPLIST_FILE" = "YES";
+				"TEST_HOST" = "$(BUILT_PRODUCTS_DIR)/TalonShot.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/TalonShot";
+				"BUNDLE_LOADER" = "$(TEST_HOST)";
+				"SWIFT_OPTIMIZATION_LEVEL" = "-O";
+				"SWIFT_COMPILATION_MODE" = "wholemodule";
+				"DEBUG_INFORMATION_FORMAT" = "dwarf-with-dsym";
+			};
+			"name" = "Release";
+		};
+		"5E946F3529EC0FA46B209446" = {
+			"isa" = "XCConfigurationList";
+			"buildConfigurations" = ("D8E314A2AFF7FC0BEB0DB544", "D56D1C6A5B928E5674DE44A6");
+			"defaultConfigurationIsVisible" = "0";
+			"defaultConfigurationName" = "Release";
+		};
+		"93B0BD8B4453CC6738463C26" = {
+			"isa" = "PBXNativeTarget";
+			"buildConfigurationList" = "5E946F3529EC0FA46B209446";
+			"buildPhases" = ("29BEEA3D856852A8CC3247ED", "D6B208DB47DA230159E08E40", "96B4702EF39C73C4DCF44E6C");
+			"buildRules" = ();
+			"dependencies" = ("DEE5A4BC5DC6E6969D361F5B");
+			"name" = "TalonShotTests";
+			"productName" = "TalonShotTests";
+			"productReference" = "482C08BAF9D4734B109BFB0F";
+			"productType" = "com.apple.product-type.bundle.unit-test";
+		};
+		"00C45FD35CB0F9C5F764F070" = {
+			"isa" = "PBXGroup";
+			"children" = ("69CF7C777BF3F89E5E681C38", "97A0D4FD99C683BE65AC4B52", "482C08BAF9D4734B109BFB0F");
+			"name" = "Products";
+			"sourceTree" = "<group>";
+		};
+		"ADCF10F76EBF2A74473E9DC4" = {
+			"isa" = "PBXGroup";
+			"children" = ("7A6860A1A04070265E6C4DE6", "CF8D0BD4B75E8C2C174692A5", "DB1B645D927A85C5D0FC9BC3", "EEFE21A1443933CA4DE017DA", "00C45FD35CB0F9C5F764F070");
+			"sourceTree" = "<group>";
+		};
+		"AB52CB08E0FDF02BF6C67C33" = {
+			"isa" = "XCBuildConfiguration";
+			"buildSettings" = {
+				"CLANG_ENABLE_MODULES" = "YES";
+				"SDKROOT" = "iphoneos";
+				"IPHONEOS_DEPLOYMENT_TARGET" = "17.0";
+				"SWIFT_VERSION" = "5.0";
+				"SWIFT_DEFAULT_ACTOR_ISOLATION" = "MainActor";
+				"SWIFT_APPROACHABLE_CONCURRENCY" = "YES";
+				"SWIFT_EMIT_LOC_STRINGS" = "YES";
+				"CODE_SIGN_STYLE" = "Automatic";
+				"DEVELOPMENT_TEAM" = "NYHN8JPMPT";
+				"TARGETED_DEVICE_FAMILY" = "1,2";
+				"SUPPORTED_PLATFORMS" = "iphoneos iphonesimulator";
+				"SUPPORTS_MACCATALYST" = "NO";
+				"ENABLE_USER_SCRIPT_SANDBOXING" = "YES";
+				"SWIFT_OPTIMIZATION_LEVEL" = "-Onone";
+				"SWIFT_ACTIVE_COMPILATION_CONDITIONS" = "DEBUG $(inherited)";
+				"ENABLE_TESTABILITY" = "YES";
+				"DEBUG_INFORMATION_FORMAT" = "dwarf";
+				"ONLY_ACTIVE_ARCH" = "YES";
+			};
+			"name" = "Debug";
+		};
+		"5283471FF90C511CFE244FFF" = {
+			"isa" = "XCBuildConfiguration";
+			"buildSettings" = {
+				"CLANG_ENABLE_MODULES" = "YES";
+				"SDKROOT" = "iphoneos";
+				"IPHONEOS_DEPLOYMENT_TARGET" = "17.0";
+				"SWIFT_VERSION" = "5.0";
+				"SWIFT_DEFAULT_ACTOR_ISOLATION" = "MainActor";
+				"SWIFT_APPROACHABLE_CONCURRENCY" = "YES";
+				"SWIFT_EMIT_LOC_STRINGS" = "YES";
+				"CODE_SIGN_STYLE" = "Automatic";
+				"DEVELOPMENT_TEAM" = "NYHN8JPMPT";
+				"TARGETED_DEVICE_FAMILY" = "1,2";
+				"SUPPORTED_PLATFORMS" = "iphoneos iphonesimulator";
+				"SUPPORTS_MACCATALYST" = "NO";
+				"ENABLE_USER_SCRIPT_SANDBOXING" = "YES";
+				"SWIFT_OPTIMIZATION_LEVEL" = "-O";
+				"SWIFT_COMPILATION_MODE" = "wholemodule";
+				"DEBUG_INFORMATION_FORMAT" = "dwarf-with-dsym";
+			};
+			"name" = "Release";
+		};
+		"4BA304E783CFBB9FA6E56552" = {
+			"isa" = "XCConfigurationList";
+			"buildConfigurations" = ("AB52CB08E0FDF02BF6C67C33", "5283471FF90C511CFE244FFF");
+			"defaultConfigurationIsVisible" = "0";
+			"defaultConfigurationName" = "Release";
+		};
+		"98F54143AB4E86B28C3AFEE0" = {
+			"isa" = "PBXProject";
+			"attributes" = {
+				"BuildIndependentTargetsInParallel" = "1";
+				"LastSwiftUpdateCheck" = "1600";
+				"LastUpgradeCheck" = "1600";
+				"TargetAttributes" = {
+					"EE349EED174D9AA5FCECC333" = {
+						"CreatedOnToolsVersion" = "16.0";
+						"ProvisioningStyle" = "Automatic";
+					};
+					"BD0B4BE80B34893AE90BC569" = {
+						"CreatedOnToolsVersion" = "16.0";
+						"ProvisioningStyle" = "Automatic";
+					};
+					"93B0BD8B4453CC6738463C26" = {
+						"CreatedOnToolsVersion" = "16.0";
+						"ProvisioningStyle" = "Automatic";
+						"TestTargetID" = "EE349EED174D9AA5FCECC333";
+					};
+				};
+			};
+			"buildConfigurationList" = "4BA304E783CFBB9FA6E56552";
+			"compatibilityVersion" = "Xcode 14.0";
+			"developmentRegion" = "zh-Hans";
+			"hasScannedForEncodings" = "0";
+			"knownRegions" = ("zh-Hans", "en", "Base");
+			"mainGroup" = "ADCF10F76EBF2A74473E9DC4";
+			"productRefGroup" = "00C45FD35CB0F9C5F764F070";
+			"projectDirPath" = "";
+			"projectRoot" = "";
+			"targets" = ("EE349EED174D9AA5FCECC333", "BD0B4BE80B34893AE90BC569", "93B0BD8B4453CC6738463C26");
+		};
+	};
+	"rootObject" = "98F54143AB4E86B28C3AFEE0";
+}
